@@ -94,8 +94,8 @@ Scores are normalized by lines of code, so large codebases aren't unfairly penal
 👉 **[Visit slopcodemonitor.ai →](https://slopcodemonitor.ai)**
 
 The dashboard is rebuilt daily and features:
-- **Dark emerald glass UI** with smooth gradients
-- **Interactive Chart.js charts** — histograms, category breakdowns, top-30 rankings
+- **Modern research-oriented UI** with responsive layouts
+- **Interactive charts** — distributions, category breakdowns and historical trends
 - **Sortable table** with score deltas (↑↓) from the previous scan
 - **SLOP Alert badges** on repos with score ≥ 7.5
 - **Detail drill-down** for every repository — see every finding, file, and line number
