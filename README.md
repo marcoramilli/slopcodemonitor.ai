@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" alt="AI Code Slop Monitor" width="220">
+  <img src="images/logo.png" alt="SLOP Code Monitor" width="300">
 </p>
 
 <h1 align="center">AI Code Slop Monitor</h1>
